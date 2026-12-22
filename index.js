@@ -1,7 +1,5 @@
-const TOKEN = "9208184268:AAHOBxJ0uQiBtZQrBNa1A7SNPfIbi4mEOy8
-";
-const GEMINI_API_KEY = "AIzaSyAu3I0DRe6JC8ifb4IFi-NhipE-h2CSm_g
-";
+const TOKEN = "9208184268:AAHOBxJ0uQiBtZQrBNa1A7SNPfIbi4mEOy8";
+const GEMINI_API_KEY = "AIzaSyAu3I0DRe6JC8ifb4IFi-NhipE-h2CSm_g";
 const TELEGRAM_API = "https://api.telegram.org/bot" + TOKEN;
 const GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=" + GEMINI_API_KEY;
 
